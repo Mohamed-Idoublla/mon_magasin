@@ -1,0 +1,17 @@
+id;nom;categorie;prix;description;stock;reference
+1;PC Gamer Pro;Ordinateurs;1299.99;Processeur Intel Core i7-13700K, RAM 32Go DDR5, SSD NVMe 1To, RTX 4070.;8;PC
+2;Laptop UltraBook;Ordinateurs;899.99;Ultrabook léger et puissant, autonomie 10h.;15;LB
+3;PC Fixe Bureau;Ordinateurs;649.99;PC fixe pour bureau, AMD Ryzen 5, 16Go RAM.;6;PCF
+4;Caméra 4K Pro;Photographie;649.99;Caméra professionnelle 4K avec stabilisation.;5;CAM
+5;Appareil Photo Bridge;Photographie;399.99;Zoom optique 60x, capteur 20MP.;7;APB
+6;Trépied Professionnel;Photographie;89.99;Trépied en aluminium, hauteur réglable.;12;TRE
+7;Écran 27 144Hz;Moniteurs;349.99;Écran gaming 27 pouces, 144Hz, 1ms.;12;ECR
+8;Écran 24 75Hz;Moniteurs;189.99;Écran Full HD 24 pouces, 75Hz.;8;EC2
+9;Écran 32 4K;Moniteurs;499.99;Écran 32 pouces 4K, HDR10, 60Hz.;4;EC3
+10;Souris Gaming RGB;Périphériques;59.99;Souris gaming avec 7 boutons programmables.;20;SOU
+11;Clavier Mécanique;Périphériques;89.99;Clavier mécanique switches bleus RGB.;15;CLA
+12;Webcam Full HD;Périphériques;79.99;Webcam 1080p avec micro intégré.;10;WEB
+13;Tapis Souris XL;Périphériques;24.99;Tapis souris XXL effet tissu.;25;TAP
+14;Casque Audio Pro;Audio;129.99;Casque surround 7.1, micro pliable.;8;CAS
+15;Enceinte Bluetooth;Audio;79.99;Enceinte portable 20W, étanche IPX7.;12;ENC
+16;Microphone USB;Audio;49.99;Microphone cardioïde pour streaming.;10;MIC
